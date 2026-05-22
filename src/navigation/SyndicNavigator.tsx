@@ -28,6 +28,8 @@ import { VotingsListScreen } from '../screens/shared/votings/VotingsListScreen';
 import { CreateVotingScreen } from '../screens/shared/votings/CreateVotingScreen';
 import { ProfileScreen } from '../screens/shared/profile/ProfileScreen';
 import { AdminLogsScreen } from '../screens/syndic/AdminLogsScreen';
+import { SyndicsListScreen } from '../screens/syndic/SyndicsListScreen';
+import { CreateEditSyndicScreen } from '../screens/syndic/CreateEditSyndicScreen';
 
 const Tab = createBottomTabNavigator();
 const Stack = createNativeStackNavigator();
@@ -75,6 +77,10 @@ const ManagementStack = () => (
       options={{ title: 'Unidade' }} />
     <Stack.Screen name="AdminLogs" component={AdminLogsScreen}
       options={{ title: 'Histórico de ações' }} />
+    <Stack.Screen name="SyndicsList" component={SyndicsListScreen}
+      options={{ title: 'Síndicos' }} />
+    <Stack.Screen name="CreateEditSyndic" component={CreateEditSyndicScreen}
+      options={{ title: 'Síndico' }} />
   </Stack.Navigator>
 );
 

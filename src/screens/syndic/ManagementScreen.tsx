@@ -1,6 +1,6 @@
 import React from 'react';
 import { View, Text, StyleSheet, TouchableOpacity, ScrollView } from 'react-native';
-import { Users, Lock, Waves, ChevronRight, ClipboardList, Building2, DoorOpen } from 'lucide-react-native';
+import { Users, Lock, Waves, ChevronRight, ClipboardList, Building2, DoorOpen, Shield } from 'lucide-react-native';
 import { Colors } from '../../constants/colors';
 import { Typography, Spacing, BorderRadius } from '../../constants/typography';
 import { Card } from '../../components/common/Card';
@@ -62,6 +62,12 @@ export const ManagementScreen: React.FC<{ navigation: any }> = ({ navigation }) 
           title="Unidades e Apartamentos"
           description="Gerencie as unidades e acompanhe as ocupações."
           onPress={() => navigation.navigate('ApartmentsList')}
+        />
+        <ManagementOption
+          icon={Shield}
+          title="Síndicos"
+          description="Cadastre e gerencie outros síndicos do condomínio."
+          onPress={() => navigation.navigate('SyndicsList')}
         />
         <ManagementOption
           icon={ClipboardList}
